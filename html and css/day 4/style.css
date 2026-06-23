@@ -1,0 +1,41 @@
+body{
+    background: whitesmoke;
+}
+form {
+    border-radius: 3px;
+    box-shadow: 0 0 10px gray;
+    padding: 10px;
+    width: 200px;
+    margin: 3em auto;
+    padding: 10px;
+}
+form input {
+    margin: 10px 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+}
+form input[type="submit"] {
+    background-color:blue;
+    color: white;
+    cursor: pointer;
+    transition: .1s;
+}
+form input[type="submit"].hover {
+    background: black;
+    color: red;
+}
+
+.ok {
+    
+    border-top: 1px solid gray;
+    margin: 0 auto;
+    width: fit-content;
+    text-align: center;
+}
+form input.yes[ type="submit"] {
+    background-color: green;
+    /* width:70%; */
+    margin-left: 30px;
+    width: fit-content;
+}

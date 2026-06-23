@@ -1,0 +1,62 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* box-shadow: 0 0px 3px gray; */
+    a {
+        padding: 1em;
+        text-decoration: none;
+        color: black;
+    }
+}
+.yes {
+    background-image: url("https://www.w3schools.com/w3images/hamburger.jpg");
+    height: 90vh;
+    display: flex;
+    align-items: end;
+    font-size: 50px;
+    color: gray;
+    
+}
+.no {
+    display: flex;
+    width: 80%;
+    margin: 0 auto;
+    padding: 10px;
+    .yaa {
+        text-align: center;
+    }
+    p {
+        margin-left: 3em;
+        font-size: 25px;
+    }
+}
+.our{
+    border-top: 1px solid gray;
+    padding: 10px;
+    display: flex;
+    width: 80%;
+    margin: auto;
+    justify-content: space-between;
+    .ok{
+        text-align: right;
+    }
+}
+.sal{
+    width: 80%;
+    margin:auto;
+    border-top: 1px solid gray;
+    
+    h3{
+        color: gray;
+        
+    }
+    form{
+        /* width: 200%; */
+    }
+}
+input{
+    width: 100%;
+    margin: 1em 0;
+    padding: .5em;
+}
